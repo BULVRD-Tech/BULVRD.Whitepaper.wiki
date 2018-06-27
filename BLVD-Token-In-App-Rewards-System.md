@@ -8,6 +8,9 @@ Users will be rewarded points for various in-app actions and contributions. Once
 
 # Points Break Down
 - **Per Mile Driven** : 2 points
+- **Per Mile Driven in AR modes** : 3 points
+- **Per New Road Sign Detected** : 7 points
+- **Per Gas Price Sign Scanned** : 7 points
 - **Police Report** : 5 points
 - **Road Closure** : 5 points
 - **Road Hazard** : 4 points
