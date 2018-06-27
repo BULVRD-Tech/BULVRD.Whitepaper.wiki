@@ -33,7 +33,8 @@ These numbers are based on best estimates as of June 4th, 2018 (~$584 USD).
 
 ## Bounty Program (1% of total supply)
 * **20%** : App / Platform Bugs/Issues
-* **80%** : Social Marketing
+* **10** : App / Platform Translations
+* **70%** : Social Marketing
 1. **35%** : Facebook
 2. **35%** : Twitter
 3. **20%** : Youtube
