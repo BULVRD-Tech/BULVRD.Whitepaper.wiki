@@ -4,11 +4,11 @@ Users will be earn BLVD Tokens via in-app contributions including driving, road 
 # Points System
 - 10 points = 1 BLVD Token
 
-Users will be rewarded points for various in-app actions and contributions. Once a user hits a set points threshold, they will be able to convert these points into BLVD Tokens. We seek to move this to a more real time system once Etherem/Blockchain systems provide near zero transaction fees. Road reports do NOT instantly give the user who made the report points, but rather once the report has been verified by at-least 2 other users.
+Users will be rewarded points for various in-app actions and contributions. Once a user hits a set points threshold, they will be able to convert these points into BLVD Tokens. We seek to move this to a more real time system once Ethereum/Blockchain systems provide near zero transaction fees, or as other 2nd layer systems become available. Road reports do NOT instantly give the user who made the report points, but rather once the report has been verified by at-least 2 other users.
 
 # Points Break Down
-- **Per Mile Driven** : 2 points
-- **Per Mile Driven in AR modes** : 3 points
+- **Per 3300 meters (~2.0 mi) Driven** : 5 points
+- **Per 3300 meters (~2.0 mi) Driven in AR modes** : 7 points
 - **Per New Road Sign Detected** : 7 points
 - **Per Gas Price Sign Scanned** : 7 points
 - **Police Report** : 5 points
