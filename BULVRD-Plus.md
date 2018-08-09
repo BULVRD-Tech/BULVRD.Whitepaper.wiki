@@ -8,7 +8,7 @@ BULVRD Plus will provide an Ad Free experience of BULVRD.
 BULVRD Plus will provide access to expanded data sets. 
 
 ## Navigation Options
-BULVRD Plus will allow for expanded navigation options.
+BULVRD Plus will allow for expanded turn by turn navigation options.
 
 ## Economics
 As of this writing, BULVRD Plus will cost 1500 BULVRD Tokens per month.
