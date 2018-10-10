@@ -17,7 +17,7 @@ Users will be rewarded points for various in-app actions and contributions. Once
 - **Traffic** : 3 points
 - **Accident** : 3 points
 - **Any other Report Type** : 2 points
-- **Vote on Report** : 0.25 points (this goes to the user voting, not the original reporter)
+- **Vote on Report** : 1 points (this goes to the user voting, not the original reporter)
 
 Expanded report types and functions to gain points are slated with future development. Please reference the road map for details as they are announced.
 
