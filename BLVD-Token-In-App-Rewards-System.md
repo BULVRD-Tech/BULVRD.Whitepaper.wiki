@@ -18,6 +18,9 @@ Users will be rewarded points for various in-app actions and contributions. Once
 - **Accident** : 3 points
 - **Any other Report Type** : 2 points
 - **Vote on Report** : 1 points (this goes to the user voting, not the original reporter)
+- **Automatic Social Share** : 10 Points
+
+To Define Automatic social share : In app, once you have connected a social account (Currently support Twitter and Mastodon) when you make a report, this will be automatically shared to your given connected social accounts. Points are rewarded ONLY if this is completed successfully. 
 
 Expanded report types and functions to gain points are slated with future development. Please reference the road map for details as they are announced.
 
