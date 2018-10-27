@@ -4,10 +4,10 @@
 * **Token Type** : ERC20
 
 ## Token Distribution
-* **22.0%** : Token Sale (Unsold tokens become available for App Contribution Rewards)
-* **47.0%** : BULVRD App Contributions Rewards (Please check Rewards tabs of Whitepaper for details)
+* **25.0%** : Token Sale (Unsold tokens become available for App Contribution Rewards)
+* **45.0%** : BULVRD App Contributions Rewards (Please check Rewards tabs of Whitepaper for details)
 * **21.0%** : BULVRD Team
-* **06.0%** : Advisors
+* **05.0%** : Advisors
 * **04.0%** : BULVRD Inc
 
 ## Token Sale Launch Summary
