@@ -3,7 +3,7 @@ Users will be earn BLVD Tokens via in-app contributions including driving, road 
 
 # Earning Break Down
 - **Per 3300 meters (~2.0 mi) Driven** : 2 tokens
-- **Per 3300 meters (~2.0 mi) Driven in AR mode** : 2 tokens
+- **Per 3300 meters (~2.0 mi) Driven in AR mode** : 3 tokens
 - **Road Closure** : 3 tokens
 - **Police Report** : 2 tokens
 - **Road Hazard** : 2 tokens
