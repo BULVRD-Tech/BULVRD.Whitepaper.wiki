@@ -4,12 +4,17 @@ There will be numerous ways directly within the ecosystem to leverage the tokens
 ## In-App 
 - User to User 'thanks'
 - Location based Token Drops
-- Acquire BULVRD Digital Collectibles
+- Stake NFTs on map
 
-## Staking
+## BULVRD Dashboard (web)
+- BULVRD Local : Location based advertising platform
+- In-App pro subscription 
+- Location based Token Drops
+- Acquire BULVRD Digital Collectibles
+- BLVD token transactions via 0x Instant
 - Stake NFTs at a specific location
 - Stake tokens to run as a BULVRD Node
+- Web Store
 
 ## Extras
-- Location based advertising platform
-- In-App pro subscription 
+- Voting rights in BLVD DAO
