@@ -24,6 +24,7 @@ BULVRD will move the Android and iOS apps to public availability on their respec
 ### Token Launch Event Distribution Process
 * Each Wallet with at least 1 qualified contribution starts with a base of 2500 tokens.
 * Based on users in-app contributions during the event, they will be given their share of the token supply.
+* Tokens will have a whitelist transfer period. Requiring the holder to use 2% of their tokens (capped at 25,000 tokens) across any of the whitelisted use cases. Otherwise the holder will need to wait the period out, which will be 35 days after the token distribution. 
 
 ### Example
 We will need to start with some theoretical base numbers.
