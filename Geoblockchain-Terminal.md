@@ -1,0 +1,2 @@
+# High Level
+While the BULVRD Reward token system leverages Ethereum (ERC20), BULVRD will have multiple decentralized integrations wrapped into a 'Bloomberg Terminal'-esk system to create an all new way to understand and visualize all decentralized geolocation data. BULVRD is currently looking to have this available towards the end of 2019 as a beta.
