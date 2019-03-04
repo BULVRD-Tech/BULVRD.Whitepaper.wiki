@@ -4,12 +4,12 @@
 * **Token Type** : ERC20
 
 ## Token Distribution
-* **06.0%** : Whitelist Token Sale (Unsold : 50% burn - 50% Airdropped to token holders after Token Launch Event) 
-* **20.0%** : Token Launch Event
-* **45.0%** : BULVRD In-App Contributions Rewards (Please check Rewards tabs of Whitepaper for details)
-* **22.0%** : BULVRD Team (12 month rolling lock)
-* **02.0%** : Advisors (6 month lock)
-* **05.0%** : BULVRD Inc (50% 18 month lock)
+* **01.0%** : Bounty Program 
+* **15.0%** : Token Launch Event
+* **50.0%** : BULVRD In-App Contributions Rewards (Please check Rewards tabs of Whitepaper for details)
+* **26.0%** : BULVRD Team (12 month rolling lock)
+* **01.5%** : Advisors (6 month lock)
+* **06.5%** : BULVRD Inc (50% 18 month lock)
 
 ## Token Launch Program
 BULVRD is looking to take a new approach for distribution of the initial token supply. With this new approach, anyone on a global level will be able to participate. You can also see our website for more on the [Token Launch Event](https://bulvrdapp.com/token-launch-event).
