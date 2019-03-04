@@ -15,9 +15,9 @@
 BULVRD is looking to take a new approach for distribution of the initial token supply. With this new approach, anyone on a global level will be able to participate. You can also see our website for more on the [Token Launch Event](https://bulvrdapp.com/token-launch-event).
 
 ### Token Launch Specs
-* **Start Date** : March 8th, 2019
-* **End Date** : April 19th, 2019
-* **Token Distribution** : April 23rd, 2019
+* **Start Date** : March 22nd, 2019
+* **End Date** : May 3rd, 2019
+* **Token Distribution** : May 7th, 2019
 
 BULVRD will move the Android and iOS apps to public availability on their respective app stores, and deploy to the main Ethereum network. During the given dates, all in-app earnings (while rewarding users with the existing token model) will also give them a basis of the token supply for the launch program. 
 
@@ -29,13 +29,13 @@ BULVRD will move the Android and iOS apps to public availability on their respec
 ### Example
 We will need to start with some theoretical base numbers.
 
-**TLE Supply :** 10,000,000,000
+**TLE Supply :** 7,500,000,000
 
 **Users :** 25,000
 
 **Base Giveaway :** 25,000 * 2500 = 62,500,000
 
-**Earning Giveaway :** 10,000,000,000 - 62,500,000 = 9,937,500,000
+**Earning Giveaway :** 7,500,000,000 - 62,500,000 = 7,437,500,000
 
 
 **Total Contributions :** 150,000,000
@@ -44,9 +44,9 @@ We will need to start with some theoretical base numbers.
 
 (25,000 / 150,000,000) = 0.00016666666
 
-9,937,500,000 * 0.00016666666 = 1656249.93375
+7,437,500,000 * 0.00016666666 = 1,239,583.28375
 
-1656249.93375 (Earn from pool) + 2500 (base earning) = 1658749.93375
+1,239,583.28375 (Earn from pool) + 2500 (base earning) = 1,242,083.28375
 
 
-Thus, User A would be sent 1,658,749.93375 BLVD tokens at the conclusion of the Token Launch Event.
+Thus, User A would be sent 1,242,083.28375 BLVD tokens at the conclusion of the Token Launch Event.
