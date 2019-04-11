@@ -1,6 +1,25 @@
 # High Level
 Users will be earn BLVD Tokens via in-app contributions including driving, road reports, and community interactions.
 
+## Report Types
+BULVRD will leverage set report types, stored as constant values. Here we will outline the current supported values. These values will expand overtime as community needs arise.
+
+- Police
+- Closure
+- Traffic
+- Hazard
+- Construction
+- Speed Cam
+- Red Light Cam
+- Accident
+- Speed Trap
+- Wildlife
+- Weather Alert
+- Police Checkpoint
+- Pothole
+- Speed Bump
+
+
 # Earning Break Down
 - **Per 3300 meters (~2.0 mi) Driven** : 2 tokens
 - **Per 3300 meters (~2.0 mi) Driven in AR mode** : 3 tokens
