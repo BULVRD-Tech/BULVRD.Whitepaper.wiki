@@ -48,7 +48,13 @@ Users will be rewarded for various in-app actions and contributions. Once a user
 # Economics
 The token earnings and token max supply have been designed around a set economic system. On average we project users to earn roughly 50 BLVD tokens per day. In a theoretical situation, if BULVRD were to launch with 1 million daily active users, it would take roughly 4 yrs to meet the max token supply. This provides ampule runway for incentives to the user base.
 
-As of April 10th 2019, a user will need to have earned at-least 500 tokens to have them deposited to their wallet. We reserve the right to adjust this minimum limit if gas prices increase dramatically. BULVRD may also need to set a percentage of transfer cost onto the end user, which would be deducted from the available BLVD tokens. As of January 9th 2019, BULVRD is planning on covering transfer cost for users.
+# Requesting Tokens
+Users are able to request their earnings to be minted on-chain once they have hit various thresholds and requirements. As of April 24th 2019, a user will need to have earned at-least 1250 tokens to have them deposited to their wallet. Token request include other requirements and restrictions including:
+- Can only request once every 24 hours
+- Must have an internet connection
+- Must pass on-device security if available (Touch ID, Face ID, fingerprint, etc)
+
+BULVRD currently handles the transactions for the end user, covering gas fees to mint the earned tokens. Future iterations will enable a user to cover fees if they'd wish to mint their earnings more often.
 
 ## Levels
 As users make in-app contributions, they will level up based on their earnings. Each level will send a user a special BULVRD Digital collectible for reaching these milestones.
