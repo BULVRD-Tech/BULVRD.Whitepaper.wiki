@@ -4,49 +4,19 @@
 * **Token Type** : ERC20
 
 ## Token Distribution
-* **01.0%** : Bounty Program 
-* **15.0%** : Token Launch Event
-* **50.0%** : BULVRD In-App Contributions Rewards (Please check Rewards tabs of Whitepaper for details)
+* **01.0%** : Token Launch Event + Bounty Program 
+* **08.0%** : IEO
+* **58.0%** : BULVRD In-App Contributions Rewards (Please check Rewards tabs of Whitepaper for details)
 * **26.0%** : BULVRD Team (12 month rolling lock)
-* **01.5%** : Advisors (6 month lock)
-* **06.5%** : BULVRD Inc (50% 18 month lock)
+* **02.0%** : Advisors (6 month lock)
+* **05.0%** : BULVRD Inc (50% 18 month lock)
 
 ## Token Launch Program
 BULVRD is looking to take a new approach for distribution of the initial token supply. With this new approach, anyone on a global level will be able to participate. You can also see our website for more on the [Token Launch Event](https://bulvrdapp.com/token-launch-event).
 
 ### Token Launch Specs
-* **Start Date** : March 22nd, 2019
-* **End Date** : May 3rd, 2019
-* **Token Distribution** : May 7th, 2019
+* **Start Date** : TBA
+* **End Date** : TBA
+* **Token Distribution** : TBA
 
 BULVRD will move the Android and iOS apps to public availability on their respective app stores, and deploy to the main Ethereum network. During the given dates, all in-app earnings (while rewarding users with the existing token model) will also give them a basis of the token supply for the launch program. 
-
-### Token Launch Event Distribution Process
-* Each Wallet with at least 1 qualified contribution starts with a base of 2500 tokens.
-* Based on users in-app contributions during the event, they will be given their share of the token supply.
-* Tokens will have a whitelist transfer period. Requiring the holder to use 2% of their tokens (capped at 25,000 tokens) across any of the whitelisted use cases. Otherwise the holder will need to wait the period out, which will be 35 days after the token distribution. 
-
-### Example
-We will need to start with some theoretical base numbers.
-
-**TLE Supply :** 7,500,000,000
-
-**Users :** 25,000
-
-**Base Giveaway :** 25,000 * 2500 = 62,500,000
-
-**Earning Giveaway :** 7,500,000,000 - 62,500,000 = 7,437,500,000
-
-
-**Total Contributions :** 150,000,000
-
-**User A Contributions :** 25,000
-
-(25,000 / 150,000,000) = 0.00016666666
-
-7,437,500,000 * 0.00016666666 = 1,239,583.28375
-
-1,239,583.28375 (Earn from pool) + 2500 (base earning) = 1,242,083.28375
-
-
-Thus, User A would be sent 1,242,083.28375 BLVD tokens at the conclusion of the Token Launch Event.
