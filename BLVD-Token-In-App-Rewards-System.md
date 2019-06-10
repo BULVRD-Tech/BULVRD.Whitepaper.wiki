@@ -57,4 +57,11 @@ Users are able to request their earnings to be minted on-chain once they have hi
 BULVRD currently handles the transactions for the end user, covering gas fees to mint the earned tokens. Future iterations will enable a user to cover fees if they'd wish to mint their earnings more often.
 
 ## Levels
-As users make in-app contributions, they will level up based on their earnings. Each level will send a user a special BULVRD Digital collectible for reaching these milestones.
+As users make in-app contributions, they will level up based on their earnings. Each level will send a user a special BULVRD Digital collectible for reaching these milestones. 
+
+- Level 1 : 200 - 999 BLVD
+- Level 2 : 1000 - 2999 BLVD
+- Level 3 : 3000 - 5999 BLVD
+- Level 4 : 6000 - 11999 BLVD
+- Level 5 : 12000+ BLVD
+
