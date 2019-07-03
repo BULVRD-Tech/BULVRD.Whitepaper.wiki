@@ -22,6 +22,7 @@ BULVRD will leverage set report types, stored as constant values. Here we will o
 
 # Earning Break Down
 - **Per 3300 meters (~2.0 mi) Driven** : 2 tokens
+- **Per 3300 meters (~2.0 mi) Driven w/ OBD2 Connection** : 2 tokens
 - **Per 3300 meters (~2.0 mi) Driven in AR mode** : 3 tokens
 - **Road Closure** : 3 tokens
 - **Police Report** : 2 tokens
@@ -34,6 +35,7 @@ BULVRD will leverage set report types, stored as constant values. Here we will o
 - **Automatic Social Share** : 1 token
 - **New User Referral** : 7 tokens
 - **Per Speed limit Sign Detected** : 0.20 token
+- **Per Initial Report** : 0.20 token
 - **Per Gas Price Sign Scanned** : 5 tokens (Will not be available at launch)
 
 To Define Automatic social share : In app, once you have connected a social account (Currently support Twitter with more to be added as time goes on) when you make a report, this will be automatically shared to your given connected social accounts. Rewarded ONLY if this is completed successfully. 
