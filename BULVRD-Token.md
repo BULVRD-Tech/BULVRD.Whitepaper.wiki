@@ -1,5 +1,5 @@
 # Token Basics
-* **Total Supply** : 50,000,000,000
+* **Max Supply** : 50,000,000,000
 * **Ticker** : BLVD
 * **Token Type** : ERC20
 
