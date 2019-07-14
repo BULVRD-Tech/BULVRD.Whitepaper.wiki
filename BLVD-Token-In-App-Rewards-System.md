@@ -51,15 +51,15 @@ Users will be rewarded for various in-app actions and contributions. Once a user
 The token earnings and token max supply have been designed around a set economic system. On average we project users to earn roughly 50 BLVD tokens per day. In a theoretical situation, if BULVRD were to launch with 1 million daily active users, it would take roughly 4 yrs to meet the max token supply. This provides ampule runway for incentives to the user base.
 
 # Requesting Tokens
-Users are able to request their earnings to be minted on-chain once they have hit various thresholds and requirements. As of April 24th 2019, a user will need to have earned at-least 1250 tokens to have them deposited to their wallet. Token request include other requirements and restrictions including:
+Users are able to request their earnings to be minted on-chain once they have hit various thresholds and requirements. As of July 14th 2019, a user will need to have earned at-least 2500 tokens to have them deposited to their wallet. Token request include other requirements and restrictions including:
 - Can only request once every 24 hours
 - Must have an internet connection
 - Must pass on-device security if available (Touch ID, Face ID, fingerprint, etc)
 
-BULVRD currently handles the transactions for the end user, covering gas fees to mint the earned tokens. Future iterations will enable a user to cover fees if they'd wish to mint their earnings more often.
+BULVRD currently handles the transactions for the end user, covering gas fees to mint the earned tokens. Future iterations will enable a user to cover fees if they'd wish to mint their earnings more often. BULVRD is also working towards a more dynamic token request model using an algorithm to decided the minimum tokens based on current gas fees of the Ethereum blockchain network.
 
 ## Levels
-As users make in-app contributions, they will level up based on their earnings. Each level will send a user a special BULVRD Digital collectible for reaching these milestones. 
+As users make in-app contributions, they will level up based on their earnings. Each level will send a user a special BULVRD Digital collectible for reaching these milestones. This will not be enabled at full main network launch and will be rolled out at a later date. 
 
 - Level 1 : 200 - 999 BLVD
 - Level 2 : 1000 - 2999 BLVD
