@@ -51,7 +51,7 @@ Users will be rewarded for various in-app actions and contributions. Once a user
 The token earnings and token max supply have been designed around a set economic system. On average we project users to earn roughly 50 BLVD tokens per day. In a theoretical situation, if BULVRD were to launch with 1 million daily active users, it would take roughly 4 yrs to meet the max token supply. This provides ampule runway for incentives to the user base.
 
 # Requesting Tokens
-Users are able to request their earnings to be minted on-chain once they have hit various thresholds and requirements. As of July 14th 2019, a user will need to have earned at-least 2500 tokens to have them deposited to their wallet. Token request include other requirements and restrictions including:
+Users are able to request their earnings to be minted on-chain once they have hit various thresholds and requirements. As of August 1st 2019, a user will need to have earned at-least 3500 tokens to have them deposited to their wallet. Token request include other requirements and restrictions including:
 - Can only request once every 24 hours
 - Must have an internet connection
 - Must pass on-device security if available (Touch ID, Face ID, fingerprint, etc)
