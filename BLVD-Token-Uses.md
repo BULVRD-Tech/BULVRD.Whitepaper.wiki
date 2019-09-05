@@ -4,6 +4,8 @@ There will be numerous ways directly within the ecosystem to leverage the tokens
 These outlined token uses will become available over time. Please check our public roadmap for the general timeline.
 
 ## In-App 
+- Limited Edition digital collectible map styles ERC-721 tokens
+- BULVRD ULTRA ERC-1337 smart contract subscription
 - User to User 'thanks'
 - Location based Token Drops
 - Stake NFTs on map
