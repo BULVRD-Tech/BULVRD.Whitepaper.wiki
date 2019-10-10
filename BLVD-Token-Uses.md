@@ -5,7 +5,7 @@ These outlined token uses will become available over time. Please check our publ
 
 ## In-App 
 - Limited Edition digital collectible map styles ERC-721 tokens
-- BULVRD ULTRA ERC-1337 smart contract subscription
+- BULVRD ULTRA smart contract subscription
 - User to User 'thanks'
 - Location based Token Drops
 - Stake NFTs on map
