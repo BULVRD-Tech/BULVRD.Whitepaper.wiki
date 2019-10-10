@@ -11,3 +11,6 @@ Within the BULVRD Drive apps, the given user will automatically unlock features 
 - View BULVRD Group Hubs
 - Connect Spotify for in-app music controls and track metadata + visuals
 - First access to new features
+
+## Future
+BULVRD is exploring making the minimum require more dynamic. Current ideas include a % of the top token holder in-app. We are continuously working with the community to refine and improve HODLr.
